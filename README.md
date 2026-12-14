@@ -12,6 +12,19 @@
 
 ---
 
+<!-- quickstart:start -->
+## ⚡ 30 秒上手
+
+1. **让 Agent 自己装（推荐）**：把本仓库链接发给支持 `SKILL.md` 的 Agent（Claude Code / Codex / WorkBuddy 等），然后说：
+
+   > 帮我安装这个 Skill：https://github.com/xiaciyiding24/workbuddy-handbook。阅读 SKILL.md 后，用 workbuddy-handbook 告诉我怎么设置定时任务，并给出原文页码。
+
+2. **或者手动加载**：`git clone https://github.com/xiaciyiding24/workbuddy-handbook.git`，把仓库根目录（`SKILL.md` 所在处）放入你的 Agent Skills 目录。
+
+**环境**：纯文本 · 可离线 · 精确到页码 · [English quick start ↓](#english) · [回到顶部 ↑](#top)
+<!-- quickstart:end -->
+
+---
 WorkBuddy 操作手册助手。把《WorkBuddy 操作手册》（桌面客户端 5.12 系列，资料截止 2026 年 12 月）变成可直接查询和执行的操作知识库。
 
 ## 能回答什么
