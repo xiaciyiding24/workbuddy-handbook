@@ -1,5 +1,17 @@
 # workbuddy-handbook
 
+<a id="top"></a>
+
+![封面：WorkBuddy 操作手册助手 — WorkBuddy Handbook Assistant](assets/cover.png)
+
+> **中文** · 289 页操作手册变成可按章检索的知识库：精确操作路径、提示词与验收清单。
+>
+> **English** · Turn the 289-page WorkBuddy 5.12 manual into a searchable, citation-accurate knowledge base with offline RAG: 28 chapters, appendices A–G, exact operation paths and prompts.
+
+**中文** · [English](#english)
+
+---
+
 WorkBuddy 操作手册助手。把《WorkBuddy 操作手册》（桌面客户端 5.12 系列，资料截止 2026 年 12 月）变成可直接查询和执行的操作知识库。
 
 ## 能回答什么
@@ -34,3 +46,5 @@ MIT
 ## English
 
 **WorkBuddy handbook knowledge base** (desktop client 5.12 series, data as of Dec 2026). Answers what WorkBuddy is, how to install and sign in, how to create tasks and write prompts, and how to manage tasks, artifacts and models — with chapter- and page-accurate citations. Pure text, zero dependencies, fully offline; includes a one-page quick-reference card for small-context models.
+
+<p align="right"><sub><a href="#top">↑ 中文 / Back to top</a></sub></p>
