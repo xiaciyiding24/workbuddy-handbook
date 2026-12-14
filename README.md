@@ -31,3 +31,6 @@ templates/    # 常用操作模板
 ## License
 
 MIT
+## English
+
+**WorkBuddy handbook knowledge base** (desktop client 5.12 series, data as of Dec 2026). Answers what WorkBuddy is, how to install and sign in, how to create tasks and write prompts, and how to manage tasks, artifacts and models — with chapter- and page-accurate citations. Pure text, zero dependencies, fully offline; includes a one-page quick-reference card for small-context models.
