@@ -1,0 +1,11 @@
+# 环境与密钥
+.env
+
+# 系统与日志
+.DS_Store
+Thumbs.db
+*.log
+
+# 打包产物
+dist/
+*.zip
