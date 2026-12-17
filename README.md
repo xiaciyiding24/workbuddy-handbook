@@ -4,9 +4,9 @@
 
 ![封面：WorkBuddy 操作手册助手 — WorkBuddy Handbook Assistant](assets/cover.png)
 
-> **中文** · 289 页操作手册变成可按章检索的知识库：精确操作路径、提示词与验收清单。
+> **中文** · WorkBuddy 操作手册知识库：安装登录、任务、提示词、产物与模型管理逐章可查，纯文本离线，零依赖
 >
-> **English** · Turn the 289-page WorkBuddy 5.12 manual into a searchable, citation-accurate knowledge base with offline RAG: 28 chapters, appendices A–G, exact operation paths and prompts.
+> **English** · WorkBuddy handbook knowledge base: install and login, tasks, prompts, artifacts and model management, chapter by chapter — offline plain text, zero dependencies
 
 **中文** · [English](#english)
 
