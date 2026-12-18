@@ -36,6 +36,9 @@ description: >
   错误码, 常见问题, 文件格式限制, 操作手册, 使用教程, how to use WorkBuddy,
   离线问答, 本地大模型, 本地模型, 离线运行, 断网, 不联网, Ollama, llama.cpp, vLLM, LM Studio,
   RAG, 检索增强生成, 语义检索, 向量索引, 知识库构建, 文档解析, 离线索引.
+license: MIT
+author: "Skill of Me"
+allowed-tools: Bash, Read, Write, Edit, Glob, Grep
 ---
 
 # WorkBuddy 操作手册助手
